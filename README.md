@@ -1,4 +1,4 @@
-# Land-Use Continuity — QGIS Plugin
+# Land-Use Continuity  (QGIS Plugin)
 
 **A lightweight research tool for assessing parcel-level spatial persistence across historical land-use datasets.**
 

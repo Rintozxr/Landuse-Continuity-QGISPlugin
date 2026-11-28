@@ -2,7 +2,7 @@
 
 **A lightweight research tool for assessing parcel-level spatial persistence across historical land-use datasets.**
 
-![Landuse continuity interface](grainchecker.png)
+![Landuse continuity interface](landuse.png)
 [Video demonstration](https://www.youtube.com/watch?v=3ipKnXsKCno)
 
 ## Research Motivation

@@ -12,8 +12,7 @@ Longitudinal urban analysis frequently requires comparing spatial datasets produ
 These inconsistencies make direct comparison difficult: a change in mapped geometry does not necessarily represent a corresponding change in the physical environment.
 
 Land-Use Continuity was developed to address a methodological question:
-
-> How can spatial persistence be identified across historical datasets when polygon boundaries and attribute structures are not directly comparable?
+How can spatial persistence be identified across historical datasets when polygon boundaries and attribute structures are not directly comparable?
 
 The plugin uses geometry-based matching to support longitudinal spatial analysis without relying on consistent feature identifiers across datasets.
 
